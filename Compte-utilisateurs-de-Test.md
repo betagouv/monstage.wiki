@@ -2,8 +2,8 @@
 
 |role|email|password|
 |---|---|---|
-|compte chef d'établissement|chef@ac-versaille.gouv.fr|okokok|
-|compte élève|manu@gmail.com|okokok|
-|compte employeur|drh@betagouv.fr|okokok|
-|compte suradmin|joel.cantaut@beta.gouv.fr|okokok|
+|compte chef d'établissement|chef@ac-versaille.gouv.fr|keepassx|
+|compte élève|manu@gmail.com|keepassx|
+|compte employeur|drh@betagouv.fr|keepassx|
+|compte suradmin|joel.cantaut@beta.gouv.fr|keepassx|
 
